@@ -1,0 +1,312 @@
+{
+  "generatedBy": "npm run eval (scripts/eval.ts)",
+  "fixtureCount": 16,
+  "labelledFindings": 31,
+  "truePositives": 31,
+  "falsePositives": 0,
+  "falseNegatives": 0,
+  "precision": 1,
+  "recall": 1,
+  "f1": 1,
+  "exactMatchFixtures": 16,
+  "fixtures": [
+    {
+      "id": "good-site",
+      "expected": [],
+      "detected": [],
+      "truePositives": [],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 100
+    },
+    {
+      "id": "missing-title-description",
+      "expected": [
+        "missing-meta-description",
+        "missing-title"
+      ],
+      "detected": [
+        "missing-meta-description",
+        "missing-title"
+      ],
+      "truePositives": [
+        "missing-meta-description",
+        "missing-title"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 85
+    },
+    {
+      "id": "no-viewport",
+      "expected": [
+        "missing-viewport"
+      ],
+      "detected": [
+        "missing-viewport"
+      ],
+      "truePositives": [
+        "missing-viewport"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 94
+    },
+    {
+      "id": "no-contact-method",
+      "expected": [
+        "no-contact-method"
+      ],
+      "detected": [
+        "no-contact-method"
+      ],
+      "truePositives": [
+        "no-contact-method"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 94
+    },
+    {
+      "id": "huge-slow-page",
+      "expected": [
+        "large-page-weight",
+        "slow-response"
+      ],
+      "detected": [
+        "large-page-weight",
+        "slow-response"
+      ],
+      "truePositives": [
+        "large-page-weight",
+        "slow-response"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 90
+    },
+    {
+      "id": "multiple-h1-no-lang",
+      "expected": [
+        "missing-lang",
+        "multiple-h1"
+      ],
+      "detected": [
+        "missing-lang",
+        "multiple-h1"
+      ],
+      "truePositives": [
+        "missing-lang",
+        "multiple-h1"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 95
+    },
+    {
+      "id": "images-missing-alt",
+      "expected": [
+        "images-missing-alt"
+      ],
+      "detected": [
+        "images-missing-alt"
+      ],
+      "truePositives": [
+        "images-missing-alt"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 96
+    },
+    {
+      "id": "http-no-structured-data",
+      "expected": [
+        "missing-structured-data",
+        "not-https"
+      ],
+      "detected": [
+        "missing-structured-data",
+        "not-https"
+      ],
+      "truePositives": [
+        "missing-structured-data",
+        "not-https"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 91
+    },
+    {
+      "id": "long-title-short-description",
+      "expected": [
+        "meta-description-too-short",
+        "title-too-long"
+      ],
+      "detected": [
+        "meta-description-too-short",
+        "title-too-long"
+      ],
+      "truePositives": [
+        "meta-description-too-short",
+        "title-too-long"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 93
+    },
+    {
+      "id": "many-scripts-slow",
+      "expected": [
+        "slow-response",
+        "too-many-scripts"
+      ],
+      "detected": [
+        "slow-response",
+        "too-many-scripts"
+      ],
+      "truePositives": [
+        "slow-response",
+        "too-many-scripts"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 95
+    },
+    {
+      "id": "form-only-contact",
+      "expected": [
+        "no-email-link",
+        "no-phone-link",
+        "no-whatsapp-link"
+      ],
+      "detected": [
+        "no-email-link",
+        "no-phone-link",
+        "no-whatsapp-link"
+      ],
+      "truePositives": [
+        "no-email-link",
+        "no-phone-link",
+        "no-whatsapp-link"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 95
+    },
+    {
+      "id": "minimal-page",
+      "expected": [
+        "missing-canonical",
+        "missing-h1",
+        "missing-lang",
+        "missing-meta-description",
+        "missing-open-graph",
+        "missing-structured-data",
+        "missing-title",
+        "missing-viewport",
+        "no-contact-method"
+      ],
+      "detected": [
+        "missing-canonical",
+        "missing-h1",
+        "missing-lang",
+        "missing-meta-description",
+        "missing-open-graph",
+        "missing-structured-data",
+        "missing-title",
+        "missing-viewport",
+        "no-contact-method"
+      ],
+      "truePositives": [
+        "missing-canonical",
+        "missing-h1",
+        "missing-lang",
+        "missing-meta-description",
+        "missing-open-graph",
+        "missing-structured-data",
+        "missing-title",
+        "missing-viewport",
+        "no-contact-method"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 63
+    },
+    {
+      "id": "local-business-no-email",
+      "expected": [
+        "no-email-link"
+      ],
+      "detected": [
+        "no-email-link"
+      ],
+      "truePositives": [
+        "no-email-link"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 99
+    },
+    {
+      "id": "fixed-width-viewport",
+      "expected": [
+        "viewport-not-responsive"
+      ],
+      "detected": [
+        "viewport-not-responsive"
+      ],
+      "truePositives": [
+        "viewport-not-responsive"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 97
+    },
+    {
+      "id": "render-blocking-scripts",
+      "expected": [
+        "render-blocking-scripts"
+      ],
+      "detected": [
+        "render-blocking-scripts"
+      ],
+      "truePositives": [
+        "render-blocking-scripts"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 98
+    },
+    {
+      "id": "error-status-page",
+      "expected": [
+        "http-error-status"
+      ],
+      "detected": [
+        "http-error-status"
+      ],
+      "truePositives": [
+        "http-error-status"
+      ],
+      "falsePositives": [],
+      "falseNegatives": [],
+      "exactMatch": true,
+      "overallScore": 93
+    }
+  ]
+}
