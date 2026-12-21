@@ -1,0 +1,212 @@
+{
+  "note": "Hand-labelled demo/eval fixtures. All businesses are fictional; URLs use the reserved .example TLD. responseTimeMs/byteLength simulate fetch metadata.",
+  "fixtures": [
+    {
+      "id": "good-site",
+      "name": "Bright Dental Clinic",
+      "description": "Well-built local business site; should flag nothing",
+      "file": "good-site.html",
+      "url": "https://bright-dental.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": []
+    },
+    {
+      "id": "missing-title-description",
+      "name": "Sharma Electricals",
+      "description": "No title tag and no meta description",
+      "file": "missing-title-description.html",
+      "url": "https://sharma-electricals.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "missing-meta-description",
+        "missing-title"
+      ]
+    },
+    {
+      "id": "no-viewport",
+      "name": "City Fitness Studio",
+      "description": "No viewport meta; desktop layout shrunk on phones",
+      "file": "no-viewport.html",
+      "url": "https://city-fitness.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "missing-viewport"
+      ]
+    },
+    {
+      "id": "no-contact-method",
+      "name": "Green Leaf Nursery",
+      "description": "No phone, email, WhatsApp, contact page, or form",
+      "file": "no-contact-method.html",
+      "url": "https://green-leaf.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "no-contact-method"
+      ]
+    },
+    {
+      "id": "huge-slow-page",
+      "name": "Mega Mart Retail",
+      "description": "2.4 MB HTML and 4.2 s response (simulated via fixture metadata)",
+      "file": "huge-slow-page.html",
+      "url": "https://mega-mart.example/",
+      "status": 200,
+      "responseTimeMs": 4200,
+      "expectedFindings": [
+        "large-page-weight",
+        "slow-response"
+      ],
+      "byteLength": 2400000
+    },
+    {
+      "id": "multiple-h1-no-lang",
+      "name": "QuickFix Plumbing",
+      "description": "Three h1 headings and no lang attribute",
+      "file": "multiple-h1-no-lang.html",
+      "url": "https://quickfix.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "missing-lang",
+        "multiple-h1"
+      ]
+    },
+    {
+      "id": "images-missing-alt",
+      "name": "Sunrise Bakery",
+      "description": "Most images have no alt text",
+      "file": "images-missing-alt.html",
+      "url": "https://sunrise-bakery.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "images-missing-alt"
+      ]
+    },
+    {
+      "id": "http-no-structured-data",
+      "name": "Old Town Books",
+      "description": "Served over plain HTTP, no structured data",
+      "file": "http-no-structured-data.html",
+      "url": "http://old-town-books.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "missing-structured-data",
+        "not-https"
+      ]
+    },
+    {
+      "id": "long-title-short-description",
+      "name": "Prime Coaching Classes",
+      "description": "Over-long title, very short meta description",
+      "file": "long-title-short-description.html",
+      "url": "https://prime-coaching.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "meta-description-too-short",
+        "title-too-long"
+      ]
+    },
+    {
+      "id": "many-scripts-slow",
+      "name": "TravelNest Tours",
+      "description": "25 external scripts and a 2.1 s response",
+      "file": "many-scripts-slow.html",
+      "url": "https://travelnest.example/",
+      "status": 200,
+      "responseTimeMs": 2100,
+      "expectedFindings": [
+        "slow-response",
+        "too-many-scripts"
+      ]
+    },
+    {
+      "id": "form-only-contact",
+      "name": "LegalEase Consultants",
+      "description": "Contact form only; no phone/email/WhatsApp links",
+      "file": "form-only-contact.html",
+      "url": "https://legalease.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "no-email-link",
+        "no-phone-link",
+        "no-whatsapp-link"
+      ]
+    },
+    {
+      "id": "minimal-page",
+      "name": "Bare Bones Page",
+      "description": "Almost empty page missing nearly every basic",
+      "file": "minimal-page.html",
+      "url": "https://bare-bones.example/",
+      "status": 200,
+      "responseTimeMs": 300,
+      "expectedFindings": [
+        "missing-canonical",
+        "missing-h1",
+        "missing-lang",
+        "missing-meta-description",
+        "missing-open-graph",
+        "missing-structured-data",
+        "missing-title",
+        "missing-viewport",
+        "no-contact-method"
+      ]
+    },
+    {
+      "id": "local-business-no-email",
+      "name": "Pawsome Pet Grooming",
+      "description": "Good local site with call + WhatsApp but no email link",
+      "file": "local-business-no-email.html",
+      "url": "https://pawsome.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "no-email-link"
+      ]
+    },
+    {
+      "id": "fixed-width-viewport",
+      "name": "Retro Auto Works",
+      "description": "Viewport locked to a fixed 1024px width",
+      "file": "fixed-width-viewport.html",
+      "url": "https://retro-auto.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "viewport-not-responsive"
+      ]
+    },
+    {
+      "id": "render-blocking-scripts",
+      "name": "StyleHub Salon",
+      "description": "Seven blocking scripts in the head",
+      "file": "render-blocking-scripts.html",
+      "url": "https://stylehub.example/",
+      "status": 200,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "render-blocking-scripts"
+      ]
+    },
+    {
+      "id": "error-status-page",
+      "name": "Gone Fishing Charters",
+      "description": "Page returns HTTP 404",
+      "file": "error-status-page.html",
+      "url": "https://gone-fishing.example/old-page",
+      "status": 404,
+      "responseTimeMs": 420,
+      "expectedFindings": [
+        "http-error-status"
+      ]
+    }
+  ]
+}
