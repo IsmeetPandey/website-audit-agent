@@ -103,7 +103,7 @@ Requirements: Node.js ≥ 20.
 ```bash
 npm install     # Next.js + React; dev: TypeScript, Vitest, tsx
 npm run dev     # http://localhost:3000
-npm test        # 81 tests: audit engine, SSRF guard, draft machine, API validation
+npm test        # 100 tests: audit engine, SSRF guard, draft machine, API validation
 npm run eval    # regenerate evals/results.json
 npm run build   # production build
 npm start       # serve the production build
