@@ -1,0 +1,32 @@
+{
+  "name": "website-audit-agent",
+  "version": "1.0.0",
+  "description": "Website audit + outreach drafts with human approval \u2014 SEO, mobile, contactability and performance-proxy checks over raw HTML, SSRF-guarded fetch, eval harness. Next.js + TypeScript, no API key for demo mode.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "eval": "tsx scripts/eval.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Ismeet Pandey",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
